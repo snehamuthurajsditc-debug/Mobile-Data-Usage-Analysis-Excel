@@ -1,4 +1,3 @@
-
 # Mobile Data Usage Analysis Dashboard – Excel
 
 ## Project Overview
@@ -38,6 +37,3 @@ This project analyzes mobile phone usage patterns using Microsoft Excel. The das
 
 ## Objective
 To transform raw mobile usage data into meaningful insights through Excel-based data analysis and visualization.
-
-## Author
-Data Analytics Fresher
